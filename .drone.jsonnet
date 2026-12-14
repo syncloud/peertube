@@ -3,14 +3,14 @@ local version = '8.3.2';
 local nginx = '1.30.7';
 local postgresql = '15-bullseye';
 local redis = '7.0.15';
-local platform = '26.10.01';
+local platform = '26.12.01';
 local golang = '1.25';
 local python = '3.12-slim-bookworm';
 local debian = 'bookworm-slim';
 local playwright = 'mcr.microsoft.com/playwright:v1.59.1-jammy';
 local store_publisher = 'stable-346';
-local distro_default = 'bookworm';
-local distros = ['bookworm', 'buster'];
+local distro_default = 'trixie';
+local distros = ['trixie', 'bookworm'];
 
 local platform_image(distro) = 'syncloud/platform-' + distro + ':' + platform;
 
